@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spkane.github.io/freecad-addon-robust-mcp-server/latest/sitemap.xml
+Sitemap: https://spkane.github.io/freecad-macro-3d-print-multi-export/sitemap.xml
+Sitemap: https://spkane.github.io/freecad-macro-cut-for-magnets/sitemap.xml
